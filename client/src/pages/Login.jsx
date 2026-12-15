@@ -75,11 +75,11 @@ function Login() {
                 autoComplete="off"
                 className="relative z-10 translate-y-10 sm:translate-y-12 md:translate-y-16 flex w-full max-w-[340px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[520px] min-h-[400px] sm:min-h-[430px] md:min-h-[450px] flex-col items-center rounded-[25px] sm:rounded-[32px] md:rounded-[38px] bg-white/60 px-5 sm:px-8 md:px-12 pt-10 sm:pt-14 md:pt-[90px] 
                 pb-10 sm:pb-12 md:pb-14 shadow-[0_12px_15px_-5px_rgba(35,65,110,0.20)] gap-5 sm:gap-6 md:gap-7"
-            
+
             >
 
                 {/* Heading */}
-               <h1 className="mt-2 sm:mt-4 md:mt-5 text-center text-2xl sm:text-3xl font-bold text-blue-600">
+                <h1 className="mt-2 sm:mt-4 md:mt-5 text-center text-2xl sm:text-3xl font-bold text-blue-600">
                     Login
                 </h1>
 
@@ -148,10 +148,19 @@ function Login() {
                     >
                         {loading ? 'Logging in...' : 'Login'}
                     </button>
+                    <p className="mt-2 text-sm text-gray-600 text-center">
+                        Don't have an account?{' '}
+                        <Link
+                            to="/register"
+                            className="font-semibold text-blue-600 hover:text-blue-800 hover:underline transition"
+                        >
+                            Sign up
+                        </Link>
+                    </p>
 
                 </div>
 
-               
+
 
             </form>
         </div>

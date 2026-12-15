@@ -64,7 +64,7 @@ function Register() {
             {/* Register Card */}
             <form
                 onSubmit={handleSubmit}
-                className="relative z-10 translate-y-8 sm:translate-y-12 md:translate-y-14 flex w-full max-w-[340px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[520px] min-h-[450px] sm:min-h-[480px] md:min-h-[500px] flex-col items-center rounded-[25px] sm:rounded-[32px] md:rounded-[38px] bg-white/60 px-5 sm:px-8 md:px-12 pt-10 sm:pt-14 md:pt-[90px] pb-10 sm:pb-12 md:pb-14 shadow-[0_12px_15px_-5px_rgba(35,65,110,0.20)] gap-5 sm:gap-6 md:gap-7"
+                className="relative z-10 translate-y-8 sm:translate-y-12 md:translate-y-14 flex w-full max-w-[340px] sm:max-w-[420px] md:max-w-[480px] lg:max-w-[520px] min-h-[450px] sm:min-h-[480px] md:min-h-[520px] flex-col items-center rounded-[25px] sm:rounded-[32px] md:rounded-[38px] bg-white/60 px-5 sm:px-8 md:px-12 pt-10 sm:pt-14 md:pt-[90px] pb-10 sm:pb-12 md:pb-14 shadow-[0_12px_15px_-5px_rgba(35,65,110,0.20)] gap-5 sm:gap-6 md:gap-7"
             >
 
                 {/* Heading */}
@@ -149,6 +149,15 @@ function Register() {
                         className="w-32 sm:w-36 md:w-40 h-9 sm:h-10 rounded-lg bg-gray-100 text-sm sm:text-base text-gray-800 font-bold shadow-[0_4px_6px_rgba(0,0,0,0.15)] hover:bg-blue-600 hover:text-white transition duration-300 disabled:opacity-50">
                         {loading ? 'Creating Account...' : 'Register'}
                     </button>
+                    <p className=" mb-3 text-sm text-gray-600 text-center">
+                        Already have an account?{' '}
+                        <Link
+                            to="/login"
+                            className="font-semibold text-blue-600 hover:text-blue-800 hover:underline transition"
+                        >
+                            Login
+                        </Link>
+                    </p>
 
                 </div>
 
